@@ -1,0 +1,13 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
