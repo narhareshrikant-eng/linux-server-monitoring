@@ -1,0 +1,5 @@
+# One systemd unit name per line. Edit for your Linux host.
+sshd
+crond
+# firewalld
+# NetworkManager
